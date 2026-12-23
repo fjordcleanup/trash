@@ -69,7 +69,7 @@
     "@coderbyheart/oxlint-config": "1.0.1",
     "@commitlint/config-conventional": "21.3.0",
     "@hello.nrfcloud.com/bdd-markdown-steps": "5.0.9",
-    "@types/aws-lambda": "8.10.165",
+    "@types/aws-lambda": "8.10.166",
     "@types/command-line-args": "5.2.3",
     "@types/node": "26.6.12",
     "@typescript/native": "npm:typescript@7.1.2",
